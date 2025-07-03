@@ -43,19 +43,8 @@ Potatoes
 Sometimes chickpeas or other vegetables
 
 ![comida](https://github.com/user-attachments/assets/ac5d8549-b4e8-485e-9ab5-e9cc750d9d60)
-<head></head><p data-start="0" data-end="251" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">A<span class="Apple-converted-space"> </span><strong data-start="2" data-end="19">bandeja paisa</strong><span class="Apple-converted-space"> </span>is one of the most iconic and hearty dishes in<span class="Apple-converted-space"> </span><strong data-start="67" data-end="88">Colombian cuisine</strong>, originating from the<span class="Apple-converted-space"> </span><strong data-start="111" data-end="124">Antioquia</strong>region (home of the "paisas"). It’s a<span class="Apple-converted-space"> </span><strong data-start="163" data-end="182">massive platter</strong><span class="Apple-converted-space"> </span>that showcases the region’s love for abundance, variety, and flavor.</p><hr data-start="253" data-end="256" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><h3 data-start="258" data-end="292" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">🍽️ What's in a Bandeja Paisa?</h3><p data-start="294" data-end="339" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">A traditional bandeja paisa usually includes:</p><div class="_tableContainer_80l1q_1" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><div tabindex="-1" class="_tableWrapper_80l1q_14 group flex w-fit flex-col-reverse">
-Component | Description
--- | --
-Carne molida | Ground beef (or sometimes grilled steak or pork belly)
-Chicharrón | Crispy fried pork belly
-Chorizo | Colombian-style sausage, often grilled
-Arroz blanco | White rice
-Frijoles rojos | Red beans in a savory stew
-Huevo frito | Fried egg (sunny-side up)
-Tajadas de plátano maduro | Fried ripe plantains
-Arepa | Corn cake, usually small and simple
-Aguacate | A slice of fresh avocado
-Morcilla (optional) | Blood sausage (not always included)
-Ensalada (optional) | Tomato
-
-</div></div>
+A bandeja paisa is one of the most iconic and hearty dishes in Colombian cuisine, originating from the Antioquia region (home of the "paisas"). It’s a massive platter that showcases the region’s love for abundance, variety, and flavor.</div></div>
+Why is it so famous?
+It’s a symbol of Paisa identity—generous, flavorful, and rustic.
+The dish represents hard work and abundance, originally made to fuel laborers.
+It’s considered Colombia’s national dish by many, despite regional debate.
