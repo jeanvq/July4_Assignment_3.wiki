@@ -32,7 +32,6 @@ Preparation: Stuffed into corn dough pockets and deep-fried until golden and cri
 
 ![tamal-tolimense-1527](https://github.com/user-attachments/assets/30f04629-36c7-4dc0-a85e-0843f0e504eb)
 A tamal tolimense is a traditional Colombian dish from the Tolima region, especially popular in cities like Ibagué and Espinal. It's a large, savory corn-based tamal wrapped in banana leaves and steamed for hours. Here's what makes it special:
-
 🌽 Main Ingredients
 Masa: Corn dough mixed with rice and sometimes peas, seasoned with spices like cumin, garlic, and color (annatto or turmeric).
 Filling:
