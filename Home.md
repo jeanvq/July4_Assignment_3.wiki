@@ -9,5 +9,3 @@ To showcase the richness of Colombia through a modern and visually appealing web
 ## 📍 Target Audience
 Tourists, curious minds, students, and anyone interested in discovering Colombian culture.
 
-🔗 [View the live site](https://your-link.com)
-# 🇨🇴 Made in Colombia
