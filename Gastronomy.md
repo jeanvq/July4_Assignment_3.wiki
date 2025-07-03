@@ -26,10 +26,8 @@ unileverfoodsolutions.com.co
 +1
 .
 Filling: Combines shredded beef—with regional variations also using pork or chicken—and papa criolla (little yellow potatoes), blended with onions, tomatoes, garlic, cumin, and herbs 
-[sweetysalado.com](https://sweetysalado.com/en/colombian-empanadas-vallunas/?utm_source=chatgpt.com)
-.
 Preparation: Stuffed into corn dough pockets and deep-fried until golden and crispy 
-[en.wikipedia.org](https://en.wikipedia.org/wiki/Empanada?utm_source=chatgpt.com
+
 
 ![tamal-tolimense-1527](https://github.com/user-attachments/assets/30f04629-36c7-4dc0-a85e-0843f0e504eb)
 
