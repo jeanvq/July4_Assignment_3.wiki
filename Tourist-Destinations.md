@@ -2,7 +2,6 @@
 
 - Cartagena de Indias
 - Medellín and its urban transformation
-- The Coffee Axis (Eje Cafetero)
 - Las Lajas Sanctuary
 - La Guajira Desert
 
@@ -16,3 +15,6 @@
 
 ## Piedra del Penon 
 ![lugares-turisticos-de-colombia-2-768x473](https://github.com/user-attachments/assets/2ce4a490-0a9d-4d56-836b-8d04ee62e774)
+
+![guajira](https://github.com/user-attachments/assets/4fc34358-ecb1-4393-8798-78a265c85ab0)
+## Desierto de la Guajira
