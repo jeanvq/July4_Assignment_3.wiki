@@ -16,5 +16,9 @@
 ## Piedra del Penon 
 ![lugares-turisticos-de-colombia-2-768x473](https://github.com/user-attachments/assets/2ce4a490-0a9d-4d56-836b-8d04ee62e774)
 
-![guajira](https://github.com/user-attachments/assets/4fc34358-ecb1-4393-8798-78a265c85ab0)
 ## Desierto de la Guajira
+![guajira](https://github.com/user-attachments/assets/4fc34358-ecb1-4393-8798-78a265c85ab0)
+
+## Santuario las Lajas
+![lajass](https://github.com/user-attachments/assets/791bf4db-2a2b-4f79-8a99-7db3c0524dc4)
+
