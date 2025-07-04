@@ -11,7 +11,6 @@ This section showcases a selection of typical Colombian dishes, such as:
 📸 All images are authentic and represent the culinary variety of each region.
 
 .![empanadas](https://github.com/user-attachments/assets/069deb0a-637e-462b-84fc-87369cb81b46)
-
 An empanada valluna (plural: empanadas vallunas) is a traditional Colombian deep‑fried corn turnover from the Valle del Cauca region, especially around Cali. They stand out because:
 Dough: Made from yellow corn flour (masa de maíz amarillo), often with added annatto for vibrant color 
 indumezmao.com.co
@@ -30,7 +29,6 @@ Preparation: Stuffed into corn dough pockets and deep-fried until golden and cri
 
 
 ![tamal-tolimense-1527](https://github.com/user-attachments/assets/30f04629-36c7-4dc0-a85e-0843f0e504eb)
-
 A tamal tolimense is a traditional Colombian dish from the Tolima region, especially popular in cities like Ibagué and Espinal. It's a large, savory corn-based tamal wrapped in banana leaves and steamed for hours. Here's what makes it special:
 🌽 Main Ingredients
 Masa: Corn dough mixed with rice and sometimes peas, seasoned with spices like cumin, garlic, and color (annatto or turmeric).
@@ -43,7 +41,6 @@ Potatoes
 Sometimes chickpeas or other vegetables
 
 ![comida](https://github.com/user-attachments/assets/ac5d8549-b4e8-485e-9ab5-e9cc750d9d60)
-
 A bandeja paisa is one of the most iconic and hearty dishes in Colombian cuisine, originating from the Antioquia region (home of the "paisas"). It’s a massive platter that showcases the region’s love for abundance, variety, and flavor.</div></div>
 Why is it so famous?
 It’s a symbol of Paisa identity—generous, flavorful, and rustic.
